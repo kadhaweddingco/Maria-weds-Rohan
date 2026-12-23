@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maria & Rohan, 1 February 2027</title>
+<meta name="description" content="You are invited to the wedding of Maria Eldhose and Dr. Rohan Mathews Roy, Palakkad, 1 February 2027.">
+<meta name="theme-color" content="#2a1140">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maria & Rohan are getting married">
+<meta property="og:description" content="1 February 2027, Palakkad. Tap to open your invitation.">
+<!-- After hosting, change this to the full address, e.g. https://your-site.com/img/share.jpg, so WhatsApp shows the photo -->
+<meta property="og:image" content="img/share.jpg">
+<link rel="preload" href="fonts/rosarivo-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<button class="cover" id="cover" type="button" aria-label="Open the invitation from Maria and Rohan">
+  <span class="drape drape-l"></span><span class="drape drape-r"></span>
+  <span class="cover-in">
+    <span class="cover-line">You are invited</span>
+    <span class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="seal-ring" cx="100" cy="100" r="93"/><circle class="seal-dots" cx="100" cy="100" r="84"/></svg><span class="seal-t">M<i>&amp;</i>R</span></span>
+    <span class="cover-tap">Tap to open</span>
+  </span>
+</button>
+
+<canvas id="petals" aria-hidden="true"></canvas>
+<button class="sound" id="sound" type="button" aria-label="Turn music on" aria-pressed="false"><i></i><i></i><i></i><i></i></button>
+<audio id="music" src="media/music.m4a" loop preload="none"></audio>
+
+<aside class="side" aria-hidden="true"><p>Maria <span>&amp;</span> Rohan</p></aside>
+
+<main class="page">
+
+  <header class="hero">
+    <img class="hero-p" src="img/white-light.webp" width="1080" height="1619" fetchpriority="high" alt="Rohan and Maria face to face in bright window light">
+    <div class="hero-t">
+      <h1><span class="mask"><b>Maria</b></span><span class="mask amp"><b>&amp;</b></span><span class="mask r"><b>Rohan</b></span></h1>
+      <p class="hero-d">Monday, 1 February 2027<br>Palakkad, Kerala</p>
+    </div>
+    <span class="cue" aria-hidden="true"></span>
+  </header>
+
+  <div class="over">
+  <section class="verse">
+    <svg class="cross" viewBox="0 0 40 60" aria-hidden="true"><path d="M20 3v54M5 20h30"/></svg>
+    <blockquote id="verse">So they are no longer two but one. Therefore what God has joined together, let man not separate.</blockquote>
+    <cite>Matthew 19:6</cite>
+  </section>
+
+  <section class="couple">
+    <figure class="wide"><img src="img/garden-close.webp" width="1080" height="1620" alt="Rohan and Maria smiling, her hand in his"></figure>
+    <p class="ask up">With the blessings of Almighty God, our families invite you to celebrate the marriage of</p>
+    <div class="person">
+      <h2 class="up">Maria Eldhose</h2>
+      <p class="up">Daughter of<br><strong>Eldhose Varghese &amp; Ajitha Eldhose</strong></p>
+      <p class="addr up">Nedilammathathil House, Malippara PO, Kothamangalam</p>
+    </div>
+    <div class="with" aria-hidden="true"><span>&amp;</span></div>
+    <div class="person">
+      <h2 class="up">Dr. Rohan Mathews Roy</h2>
+      <p class="up">Son of<br><strong>the late Roy Samuel &amp; Mariamma Roy</strong></p>
+      <p class="addr up">Puthenpurakkal House, Kannadi PO, Palakkad</p>
+    </div>
+  </section>
+
+  <section class="stack" aria-label="Photographs of Maria and Rohan">
+    <div class="stack-pin">
+      <figure class="print"><img src="img/red-look.webp" alt="Rohan and Maria looking at each other"></figure>
+      <figure class="print"><img src="img/red-laugh.webp" alt="Maria laughing as Rohan leans in"></figure>
+      <figure class="print"><img src="img/swing.webp" alt="Rohan holding Maria as she kicks up a foot"></figure>
+      <figure class="print"><img src="img/laugh.webp" alt="The couple laughing together"></figure>
+    </div>
+  </section>
+
+  <section class="events" id="events">
+    <svg class="thread" id="thread" aria-hidden="true"><path class="t-ghost"/><path class="t-line"/><circle class="t-tip" r="5"/></svg>
+    <h2 class="ev-title up">Four occasions, and a place kept for you at each</h2>
+
+    <article class="ev" data-side="r">
+      <p class="num" aria-hidden="true"><span class="mask"><b>24</b></span><small>January</small></p>
+      <h3 class="up">Engagement</h3>
+      <p class="when up">Sunday, 24 January 2027<br>11:30 am</p>
+      <p class="where up"><strong>St. Thomas Hall</strong><br>Mar Thoma Cheriyapally, Kothamangalam</p>
+      <p class="acts up"><a class="btn" data-map href="https://maps.google.com/?q=St.+Thomas+Hall,+Kothamangalam,+Kerala+686691&ftid=0x3b07e7d7f445cc01:0xc6a5da9fe08bba7b">Directions</a><a class="lnk" data-ics="engagement" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Engagement:+Maria+%26+Rohan&dates=20270124T060000Z/20270124T060000Z&location=St.+Thomas+Hall,+Kothamangalam,+Kerala">Add to calendar</a></p>
+    </article>
+
+    <article class="ev" data-side="l">
+      <p class="num" aria-hidden="true"><span class="mask"><b>29</b></span><small>January</small></p>
+      <h3 class="up">Madhuramveppu</h3>
+      <p class="when up">Friday, 29 January 2027<br>7:00 pm</p>
+      <p class="where up"><strong>Maria’s home</strong><br>Nedilammathathil House, Malippara PO, Kothamangalam</p>
+      <p class="acts up"><a class="lnk" data-ics="madhuramveppu" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Madhuramveppu:+Maria+%26+Rohan&dates=20270129T133000Z/20270129T133000Z&location=Nedilammathathil+House,+Malippara+PO,+Kothamangalam,+Kerala">Add to calendar</a></p>
+    </article>
+
+    <div class="day">
+      <div class="zari" aria-hidden="true"></div>
+      <figure class="wide"><img loading="lazy" src="img/garden-lift.webp" width="1080" height="1620" alt="Rohan carrying Maria in a purple saree under the trees"></figure>
+      <article class="ev" data-side="r">
+        <p class="num" aria-hidden="true"><span class="mask"><b>1</b></span><small>February</small></p>
+        <h3 class="up">The Wedding</h3>
+        <p class="when up">Monday, 1 February 2027<br>10:00 am</p>
+        <p class="where up"><strong>CSI Holy Trinity English Church</strong><br>SBI Junction, Palakkad</p>
+        <p class="acts up"><a class="btn" data-map href="https://maps.google.com/?q=C.S.I+Holy+Trinity+English+Church+Palakkad,+Sultanpet,+Palakkad,+Kerala&ftid=0x3ba86defa44f8e4d:0x57ae87b11c9ae6d1">Directions</a><a class="lnk" data-ics="wedding" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding:+Maria+%26+Rohan&dates=20270201T043000Z/20270201T060000Z&location=CSI+Holy+Trinity+English+Church,+Palakkad,+Kerala">Add to calendar</a></p>
+      </article>
+      <article class="ev" data-side="l">
+        <h3 class="up">Reception</h3>
+        <p class="when up">The same day<br>12:30 pm to 3:00 pm</p>
+        <p class="where up"><strong>Kalarikkal Convention Centre</strong><br>Kulavanmukku, Kuzhalmannam</p>
+        <p class="acts up"><a class="btn" data-map href="https://maps.app.goo.gl/C9ABuF94LXwzFBmu5">Directions</a><a class="lnk" data-ics="reception" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reception:+Maria+%26+Rohan&dates=20270201T070000Z/20270201T093000Z&location=Kalarikkal+Convention+Centre,+Kulavanmukku,+Kuzhalmannam,+Kerala">Add to calendar</a></p>
+      </article>
+      <div class="rings" id="rings"></div>
+      <div class="count" id="count" role="timer" aria-label="Time until the wedding">
+        <p><b data-u="d">0</b><span>days</span></p><p><b data-u="h">00</b><span>hours</span></p><p><b data-u="m">00</b><span>minutes</span></p><p><b data-u="s">00</b><span>seconds</span></p>
+      </div>
+      <p class="count-l" id="countL">until we say yes</p>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="More photographs, swipe sideways">
+    <div class="strip-in" id="strip" tabindex="0">
+      <img loading="lazy" src="img/garden-smile.webp" width="900" height="1350" alt="Maria smiling as Rohan holds her">
+      <img loading="lazy" src="img/window.webp" width="900" height="1349" alt="Maria hugging Rohan from behind by a window">
+      <img loading="lazy" src="img/garden-wave.webp" width="900" height="1350" alt="Maria waving, Rohan beside her">
+      <img loading="lazy" src="img/families.webp" width="1200" height="800" alt="Rohan and Maria holding hands with family around them">
+      <img loading="lazy" src="img/home.webp" width="900" height="1349" alt="The couple sitting on the floor at home, laughing">
+      <img loading="lazy" src="img/garden-tree.webp" width="900" height="1350" alt="Rohan and Maria under a mango tree">
+      <img loading="lazy" src="img/near.webp" width="1080" height="1619" alt="Rohan and Maria with foreheads touching">
+    </div>
+    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  </section>
+
+  <footer class="end">
+    <p class="end-t up">Your presence and your blessings are the gift we would love most.</p>
+    <p class="end-n up">Maria <span>&amp;</span> Rohan</p>
+    <button class="btn up" id="share" type="button">Share this invitation</button>
+    <div class="film">
+    <video id="film" muted loop playsinline preload="metadata" poster="img/poster.jpg" aria-label="Rohan and Maria walking hand in hand in a garden"><source src="media/couple.mp4" type="video/mp4"></video>
+    <div class="credit">
+      <p>Designed and developed by</p>
+      <p class="credit-n">Kadha Wedding Co</p>
+      <p><a class="credit-tel" href="tel:+919400022883">+91 94000 22883</a></p>
+      <p class="acts"><a class="btn" href="tel:+919400022883">Call us</a><a class="btn" target="_blank" rel="noopener" href="https://wa.me/919400022883?text=Hello%20Kadha%20Wedding%20Co%2C%20I%20would%20like%20a%20digital%20wedding%20invitation.">WhatsApp us</a></p>
+    </div>
+    </div>
+  </footer>
+  </div>
+</main>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
