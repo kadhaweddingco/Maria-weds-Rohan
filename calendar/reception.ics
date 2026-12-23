@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Maria and Rohan//EN
+BEGIN:VEVENT
+UID:reception@maria-rohan
+DTSTAMP:20261223T000000Z
+DTSTART:20270201T070000Z
+DTEND:20270201T093000Z
+SUMMARY:Reception: Maria & Rohan
+LOCATION:Kalarikkal Convention Centre\, Kulavanmukku\, Kuzhalmannam\, Kerala
+END:VEVENT
+END:VCALENDAR
